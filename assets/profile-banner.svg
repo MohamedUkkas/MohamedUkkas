@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Mohamed Ukkas - AI and Data Science Engineer</title>
+  <desc id="desc">A futuristic 3D portfolio banner with code cards and an isometric AI cube.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D1F"/>
+      <stop offset="0.55" stop-color="#101832"/>
+      <stop offset="1" stop-color="#170E35"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#38BDF8" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="14"/>
+      <feColorMatrix values="0 0 0 0 0.02 0 0 0 0 0.04 0 0 0 0 0.12 0 0 0 .75 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#94A3B8" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="24" fill="url(#grid)"/>
+  <ellipse cx="850" cy="210" rx="310" ry="260" fill="url(#glow)"/>
+
+  <g opacity=".9">
+    <circle cx="102" cy="94" r="3" fill="#67E8F9"/>
+    <circle cx="154" cy="322" r="2" fill="#C4B5FD"/>
+    <circle cx="628" cy="82" r="2" fill="#67E8F9"/>
+    <circle cx="1094" cy="88" r="3" fill="#C4B5FD"/>
+    <circle cx="1130" cy="322" r="2" fill="#67E8F9"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="62" y="70" width="620" height="280" rx="22" fill="#0D1328" fill-opacity=".86" stroke="#8B5CF6" stroke-opacity=".42"/>
+    <rect x="62" y="70" width="620" height="48" rx="22" fill="#151C38"/>
+    <path d="M62 118H682" stroke="#94A3B8" stroke-opacity=".12"/>
+    <circle cx="86" cy="94" r="6" fill="#FB7185"/>
+    <circle cx="106" cy="94" r="6" fill="#FBBF24"/>
+    <circle cx="126" cy="94" r="6" fill="#34D399"/>
+
+    <text x="94" y="150" fill="#67E8F9" font-family="monospace" font-size="18">class</text>
+    <text x="148" y="150" fill="#C4B5FD" font-family="monospace" font-size="18">MohamedUkkas</text>
+    <text x="280" y="150" fill="#94A3B8" font-family="monospace" font-size="18">:</text>
+    <text x="294" y="150" fill="#FDE68A" font-family="monospace" font-size="18">Engineer</text>
+    <text x="94" y="180" fill="#94A3B8" font-family="monospace" font-size="18">{</text>
+    <text x="118" y="212" fill="#67E8F9" font-family="monospace" font-size="18">focus</text>
+    <text x="178" y="212" fill="#94A3B8" font-family="monospace" font-size="18">=</text>
+    <text x="198" y="212" fill="#A7F3D0" font-family="monospace" font-size="18">"AI • Data • Engineering"</text>
+    <text x="118" y="244" fill="#67E8F9" font-family="monospace" font-size="18">goal</text>
+    <text x="168" y="244" fill="#94A3B8" font-family="monospace" font-size="18">=</text>
+    <text x="188" y="244" fill="#A7F3D0" font-family="monospace" font-size="18">"Build useful intelligent systems"</text>
+    <text x="118" y="276" fill="#67E8F9" font-family="monospace" font-size="18">status</text>
+    <text x="190" y="276" fill="#94A3B8" font-family="monospace" font-size="18">=</text>
+    <text x="210" y="276" fill="#A7F3D0" font-family="monospace" font-size="18">"Building every day"</text>
+    <text x="94" y="308" fill="#94A3B8" font-family="monospace" font-size="18">}</text>
+  </g>
+
+  <g transform="translate(830 210)" filter="url(#shadow)">
+    <animateTransform attributeName="transform" type="translate" values="830 210;830 198;830 210" dur="4s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+      <polygon points="0,-125 108,-63 108,63 0,125 -108,63 -108,-63" fill="url(#violet)" fill-opacity=".18" stroke="#C4B5FD" stroke-width="3"/>
+      <polygon points="0,-125 108,-63 0,0 -108,-63" fill="#A78BFA" fill-opacity=".32" stroke="#C4B5FD" stroke-width="2"/>
+      <polygon points="-108,-63 0,0 0,125 -108,63" fill="#22D3EE" fill-opacity=".18" stroke="#67E8F9" stroke-width="2"/>
+      <polygon points="108,-63 0,0 0,125 108,63" fill="#8B5CF6" fill-opacity=".24" stroke="#A78BFA" stroke-width="2"/>
+      <circle cx="0" cy="0" r="38" fill="#0F172A" stroke="#67E8F9" stroke-width="3"/>
+      <circle cx="0" cy="0" r="16" fill="#67E8F9"/>
+      <circle cx="-25" cy="-18" r="5" fill="#C4B5FD"/>
+      <circle cx="24" cy="-18" r="5" fill="#C4B5FD"/>
+      <circle cx="0" cy="28" r="5" fill="#C4B5FD"/>
+    </g>
+  </g>
+</svg>
