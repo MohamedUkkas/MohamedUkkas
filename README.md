@@ -1,123 +1,166 @@
-<div align="center">
+# Hi, I'm Mohamed Ukkas 👋
 
-[![Mohamed Ukkas profile banner](assets/profile-banner.svg)](https://github.com/MohamedUkkas)
+### AI & Data Science Student | Aspiring AI/ML Engineer | Python Developer
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-ukkas-3004862a/)
-[![Email](https://img.shields.io/badge/Email-Write_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedukkas2005@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MohamedUkkas)
+I'm a final-year **B.Tech Artificial Intelligence and Data Science student**, graduating in 2027, interested in building practical machine learning systems, data-driven applications, and AI-powered software.
 
-</div>
+I enjoy working across the development lifecycle — from exploring and preparing data to developing applications that solve real-world problems.
 
-## AI & Data Science Engineer
+Currently, I'm strengthening my foundations in **Machine Learning, Data Analytics, Python, SQL, and AI application engineering** while building practical projects.
 
-B.Tech Artificial Intelligence & Data Science student building toward **data-intensive software and AI-powered products**.
+- 🎓 B.Tech Artificial Intelligence & Data Science — 2027
+- 🧠 Interested in Machine Learning, AI Engineering, and Data Science
+- 💻 Experience with Python, SQL, Java, and Full-Stack Development
+- 📊 Interested in data analysis, predictive modelling, and visualization
+- 🚀 Building practical software and AI-focused projects
+- 📚 Continuously learning and improving through hands-on development
 
-I am expanding from frontend and full-stack foundations into **Python, SQL, data analysis, machine learning, data engineering, and AI application engineering**.
+---
 
-<div align="center">
+## 🛠️ Technical Skills
 
-[![Tech orbit](assets/tech-orbit.svg)](#technical-focus)
+### Programming Languages
+- Python
+- Java
+- SQL
 
-</div>
+### Data Science & Machine Learning
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Exploratory Data Analysis (EDA)
+- Data Preprocessing
+- Statistical Analysis
+- Machine Learning Fundamentals
+- Model Evaluation Fundamentals
 
-## Selected work
+### Data Analytics & Visualization
+- Microsoft Excel
+- Power BI
+- Tableau
+- Data Cleaning
+- Data Visualization
+- Dashboard Development
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔐 Webfarm Authentication</h3>
-      <p>React/Vite authentication interface using Firebase Authentication and React Router.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-        <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" />
-      </p>
-      <a href="https://github.com/MohamedUkkas/Webfarm-Technology-FullStack-Intern"><strong>Explore project →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎬 Streaming Interface</h3>
-      <p>Netflix-inspired frontend with responsive layouts and interactive content presentation.</p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" />
-      </p>
-      <a href="https://github.com/MohamedUkkas/codespectra-intern-netflix-clone"><strong>Explore project →</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>☕ Java Coursework</h3>
-      <p>Laboratory exercises and Eclipse projects documenting my software engineering foundation.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-      </p>
-      <a href="https://github.com/MohamedUkkas/fullstack-course-ID-UKKASJ23FSJ049"><strong>Explore project →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💼 Personal Portfolio</h3>
-      <p>A responsive static portfolio with structured project and profile content.</p>
-      <p>
-        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      </p>
-      <a href="https://github.com/MohamedUkkas/codespectra-intern-portfolio"><strong>Explore project →</strong></a>
-    </td>
-  </tr>
-</table>
+### Web & Application Development
+- HTML
+- CSS
+- JavaScript
+- React
+- TypeScript
+- Vite
+- Firebase
 
-## Technical focus
+### Databases & Cloud
+- MySQL
+- Firebase / Firestore
+- AWS EC2
+- AWS S3
 
-<details open>
-  <summary><b>Data & AI</b></summary>
+### Developer Tools
+- Git
+- GitHub
+- VS Code
+- Eclipse
 
-- Python and SQL for analysis and application development
-- Exploratory data analysis and statistical reasoning
-- Machine learning experimentation and model evaluation
-- Data ingestion, transformation, and validation
-- AI applications backed by APIs and software systems
+---
 
-</details>
+## 🚀 Featured Projects
 
-<details>
-  <summary><b>Engineering & frontend</b></summary>
+### 1. HospitalFlow AI
+**AI-Assisted Hospital Operations Coordination Platform**
 
-- Java and JavaScript fundamentals
-- React, Vite, React Router, and Tailwind CSS
-- HTML, CSS, responsive web development
-- Firebase Authentication
-- Git, GitHub, ESLint, and reproducible workflows
+A final-year project focused on improving hospital operations through a centralized platform for patient flow and resource coordination.
 
-</details>
+Areas of development:
+- Hospital operations dashboard
+- Patient and admission management
+- Bed and ICU resource management
+- Workforce and inventory management
+- Patient-flow monitoring
+- Forecasting and resource optimization concepts
 
-## GitHub activity
+**Focus:** Healthcare technology, data-driven operations, AI application development.
 
-<div align="center">
+### 2. FreshMart
+**Supermarket Management Application**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MohamedUkkas&show_icons=true&hide_border=true&theme=transparent&title_color=67E8F9&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=MohamedUkkas&show_icons=true&hide_border=true&theme=default&rank_icon=github">
-  <img alt="Mohamed Ukkas GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=MohamedUkkas&show_icons=true&hide_border=true&theme=transparent&title_color=67E8F9&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github">
-</picture>
+A supermarket application with customer-facing and staff/admin interfaces.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=MohamedUkkas&hide_border=true&theme=transparent&ring=67E8F9&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=C9D1D9&dates=94A3B8">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=MohamedUkkas&hide_border=true&theme=default">
-  <img alt="Mohamed Ukkas contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=MohamedUkkas&hide_border=true&theme=transparent&ring=67E8F9&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=C9D1D9&dates=94A3B8">
-</picture>
+Highlights:
+- Storefront and product presentation
+- Role-based admin, manager, and staff interfaces
+- Authentication and application workflows
+- Responsive user interface
 
-</div>
+**Tech Stack:** React, TypeScript, Firebase, Tailwind CSS.
 
-## Education & contact
+### 3. StayDesk AI
+**AI-Powered Hotel Receptionist Concept**
 
-**B.Tech Artificial Intelligence & Data Science — Final year**
+An application concept exploring how conversational AI and workflow automation can improve hotel guest interactions.
 
-- [LinkedIn](https://www.linkedin.com/in/mohamed-ukkas-3004862a/)
-- [GitHub](https://github.com/MohamedUkkas)
-- [Email](mailto:mohamedukkas2005@gmail.com)
+Areas being explored:
+- AI-assisted guest communication
+- Hotel enquiry handling
+- Booking workflow automation
+- Voice-first and messaging-based interactions
 
-<div align="right">
+**Focus:** AI applications, conversational interfaces, workflow automation.
 
-[![Back to top](https://img.shields.io/badge/Back_to_top-↑-8B5CF6?style=for-the-badge)](#)
+---
 
-</div>
+## 💼 Internship Experience
+
+### Machine Learning Intern — Nexila Technologies
+**January 2026**
+- Worked with Python-based data handling and preprocessing.
+- Used Pandas and NumPy for working with datasets.
+- Gained practical exposure to Scikit-learn, SQL, and Excel.
+
+### Artificial Intelligence Intern — VEI Technologies
+**August 2025**
+- Explored foundational artificial intelligence concepts.
+- Developed an understanding of AI applications and use cases.
+
+### Full-Stack Development Intern — Webfarm Technologies
+**February 2024 – March 2024**
+- Worked on web application development.
+- Contributed to application features using a full-stack development workflow.
+
+---
+
+## 📜 Certifications & Job Simulations
+
+- Deloitte — Data Analytics Job Simulation
+- Tata Group — Generative AI Job Simulation
+- Quantium — Data Science Job Simulation
+- Datacom — Introduction to Cloud
+
+---
+
+## 📈 Current Learning Goals
+
+- Strengthening Python for data science and machine learning
+- Improving SQL and database skills
+- Developing end-to-end machine learning projects
+- Learning deep learning frameworks
+- Exploring LLM application development and RAG
+- Improving data structures and algorithms
+- Learning production-oriented AI engineering practices
+
+---
+
+## 🤝 Connect With Me
+
+I'm interested in connecting with developers, data scientists, AI engineers, and people working on interesting technology projects.
+
+- **LinkedIn:** https://linkedin.com/in/MohamedUkkas
+- **GitHub:** https://github.com/MohamedUkkas
+- **Email:** mohamedukkas.ai@gmail.com
+
+---
+
+⭐ *Thanks for visiting my profile. Feel free to explore my repositories and follow my learning journey!* 
