@@ -1,166 +1,69 @@
-# Hi, I'm Mohamed Ukkas 👋
+<div align="center">
 
-### AI & Data Science Student | Aspiring AI/ML Engineer | Python Developer
+[![Mohamed Ukkas - AI and Data Science Engineer](./assets/profile-banner.svg)](https://github.com/MohamedUkkas)
 
-I'm a final-year **B.Tech Artificial Intelligence and Data Science student**, graduating in 2027, interested in building practical machine learning systems, data-driven applications, and AI-powered software.
+</div>
 
-I enjoy working across the development lifecycle — from exploring and preparing data to developing applications that solve real-world problems.
+<h1 align="center">Mohamed Ukkas</h1>
+<h3 align="center">AI &amp; Data Science · Machine Learning · Software Engineering</h3>
 
-Currently, I'm strengthening my foundations in **Machine Learning, Data Analytics, Python, SQL, and AI application engineering** while building practical projects.
+<p align="center">
+  <a href="https://linkedin.com/in/MohamedUkkas">LinkedIn</a> ·
+  <a href="https://github.com/MohamedUkkas">GitHub</a> ·
+  <a href="mailto:mohamedukkas.ai@gmail.com">Email</a>
+</p>
 
-- 🎓 B.Tech Artificial Intelligence & Data Science — 2027
-- 🧠 Interested in Machine Learning, AI Engineering, and Data Science
-- 💻 Experience with Python, SQL, Java, and Full-Stack Development
-- 📊 Interested in data analysis, predictive modelling, and visualization
-- 🚀 Building practical software and AI-focused projects
-- 📚 Continuously learning and improving through hands-on development
+<p align="center">
+  Final-year B.Tech student in <strong>Artificial Intelligence &amp; Data Science</strong>, graduating in 2027.
+  I build practical, data-driven applications and learn by turning ideas into working systems.
+</p>
 
----
+<div align="center">
 
-## 🛠️ Technical Skills
+![Technology Orbit](./assets/tech-orbit.svg)
 
-### Programming Languages
-- Python
-- Java
-- SQL
+</div>
 
-### Data Science & Machine Learning
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Seaborn
-- Exploratory Data Analysis (EDA)
-- Data Preprocessing
-- Statistical Analysis
-- Machine Learning Fundamentals
-- Model Evaluation Fundamentals
+## Selected work
 
-### Data Analytics & Visualization
-- Microsoft Excel
-- Power BI
-- Tableau
-- Data Cleaning
-- Data Visualization
-- Dashboard Development
+| Project | Focus | Technologies |
+| :--- | :--- | :--- |
+| **[HospitalFlow AI](https://github.com/MohamedUkkas)** | AI-assisted hospital operations and resource coordination | Python · Data · ML |
+| **[FreshMart](https://github.com/MohamedUkkas)** | Role-based supermarket management application | React · TypeScript · Firebase |
+| **[StayDesk AI](https://github.com/MohamedUkkas)** | Conversational AI concept for hotel guest interactions | AI · Automation |
 
-### Web & Application Development
-- HTML
-- CSS
-- JavaScript
-- React
-- TypeScript
-- Vite
-- Firebase
+## Experience
 
-### Databases & Cloud
-- MySQL
-- Firebase / Firestore
-- AWS EC2
-- AWS S3
+- **Machine Learning Intern** — Nexila Technologies · January 2026
+- **Artificial Intelligence Intern** — VEI Technologies · August 2025
+- **Full-Stack Development Intern** — Webfarm Technologies · February–March 2024
 
-### Developer Tools
-- Git
-- GitHub
-- VS Code
-- Eclipse
+## Toolkit
 
----
+```text
+Python          Pandas / NumPy / Scikit-learn
+SQL             MySQL / Data modeling
+Visualization   Excel / Power BI / Tableau
+Web             HTML / CSS / JavaScript / React
+Databases       Firebase / Firestore
+Cloud           AWS EC2 / AWS S3
+Tools           Git / GitHub / VS Code
+```
 
-## 🚀 Featured Projects
+## Learning now
 
-### 1. HospitalFlow AI
-**AI-Assisted Hospital Operations Coordination Platform**
+- Production-oriented machine learning
+- Deep learning frameworks
+- LLM applications and RAG
+- Data structures and algorithms
+- End-to-end AI engineering
 
-A final-year project focused on improving hospital operations through a centralized platform for patient flow and resource coordination.
+<div align="center">
 
-Areas of development:
-- Hospital operations dashboard
-- Patient and admission management
-- Bed and ICU resource management
-- Workforce and inventory management
-- Patient-flow monitoring
-- Forecasting and resource optimization concepts
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MohamedUkkas&show_icons=true&hide_border=true&title_color=c7ff3d&text_color=f1eee7&icon_color=9d88ff&bg_color=090a0f)](https://github.com/MohamedUkkas)
 
-**Focus:** Healthcare technology, data-driven operations, AI application development.
+</div>
 
-### 2. FreshMart
-**Supermarket Management Application**
-
-A supermarket application with customer-facing and staff/admin interfaces.
-
-Highlights:
-- Storefront and product presentation
-- Role-based admin, manager, and staff interfaces
-- Authentication and application workflows
-- Responsive user interface
-
-**Tech Stack:** React, TypeScript, Firebase, Tailwind CSS.
-
-### 3. StayDesk AI
-**AI-Powered Hotel Receptionist Concept**
-
-An application concept exploring how conversational AI and workflow automation can improve hotel guest interactions.
-
-Areas being explored:
-- AI-assisted guest communication
-- Hotel enquiry handling
-- Booking workflow automation
-- Voice-first and messaging-based interactions
-
-**Focus:** AI applications, conversational interfaces, workflow automation.
-
----
-
-## 💼 Internship Experience
-
-### Machine Learning Intern — Nexila Technologies
-**January 2026**
-- Worked with Python-based data handling and preprocessing.
-- Used Pandas and NumPy for working with datasets.
-- Gained practical exposure to Scikit-learn, SQL, and Excel.
-
-### Artificial Intelligence Intern — VEI Technologies
-**August 2025**
-- Explored foundational artificial intelligence concepts.
-- Developed an understanding of AI applications and use cases.
-
-### Full-Stack Development Intern — Webfarm Technologies
-**February 2024 – March 2024**
-- Worked on web application development.
-- Contributed to application features using a full-stack development workflow.
-
----
-
-## 📜 Certifications & Job Simulations
-
-- Deloitte — Data Analytics Job Simulation
-- Tata Group — Generative AI Job Simulation
-- Quantium — Data Science Job Simulation
-- Datacom — Introduction to Cloud
-
----
-
-## 📈 Current Learning Goals
-
-- Strengthening Python for data science and machine learning
-- Improving SQL and database skills
-- Developing end-to-end machine learning projects
-- Learning deep learning frameworks
-- Exploring LLM application development and RAG
-- Improving data structures and algorithms
-- Learning production-oriented AI engineering practices
-
----
-
-## 🤝 Connect With Me
-
-I'm interested in connecting with developers, data scientists, AI engineers, and people working on interesting technology projects.
-
-- **LinkedIn:** https://linkedin.com/in/MohamedUkkas
-- **GitHub:** https://github.com/MohamedUkkas
-- **Email:** mohamedukkas.ai@gmail.com
-
----
-
-⭐ *Thanks for visiting my profile. Feel free to explore my repositories and follow my learning journey!* 
+<p align="center">
+  <strong>Building useful intelligent systems, one project at a time.</strong>
+</p>

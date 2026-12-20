@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090a0f" />
+    <meta name="description" content="Mohamed Ukkas — AI, data science and software engineering portfolio." />
+    <title>Mohamed Ukkas — AI Engineer</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23090a0f'/%3E%3Ctext x='50' y='58' text-anchor='middle' fill='%23c7ff3d' font-family='Arial' font-size='30' font-weight='700'%3EMU%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="field" aria-hidden="true"></canvas>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true"><span></span></div>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Mohamed Ukkas home">
+        <span class="brand-mark">MU</span>
+        <span class="brand-name">Mohamed Ukkas</span>
+      </a>
+      <div class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+      </div>
+      <a class="nav-contact" href="mailto:mohamedukkas.ai@gmail.com">
+        <span>Let's talk</span>
+        <span class="arrow">↗</span>
+      </a>
+    </nav>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="status reveal">
+            <span class="status-dot"></span>
+            <span>Open to opportunities</span>
+          </div>
+          <h1 id="hero-title" class="reveal">
+            Engineering
+            <span class="outline">intelligent</span>
+            systems.
+          </h1>
+          <p class="hero-lede reveal">
+            AI &amp; Data Science student crafting useful products at the intersection
+            of <strong>machine learning</strong>, <strong>data</strong>, and <strong>software</strong>.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="button primary" href="#work">Explore work <span>↓</span></a>
+            <a class="button ghost" href="https://github.com/MohamedUkkas" target="_blank" rel="noreferrer">
+              GitHub <span>↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Interactive 3D profile portrait">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="profile-stage" id="profileStage">
+            <div class="profile-glow"></div>
+            <div class="profile-card">
+              <div class="card-grid"></div>
+              <img src="./assets/avatar.jpg" alt="Mohamed Ukkas" />
+              <div class="scan-line"></div>
+              <div class="corner tl"></div>
+              <div class="corner tr"></div>
+              <div class="corner bl"></div>
+              <div class="corner br"></div>
+            </div>
+            <div class="float-chip chip-one">
+              <span class="chip-icon">01</span>
+              <span>Data<br />Science</span>
+            </div>
+            <div class="float-chip chip-two">
+              <span class="chip-icon">AI</span>
+              <span>ML<br />Systems</span>
+            </div>
+            <div class="float-chip chip-three">
+              <span class="chip-icon">&lt;/&gt;</span>
+              <span>Full<br />Stack</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Skills">
+        <div class="ticker-track">
+          <span>PYTHON</span><b>◆</b><span>MACHINE LEARNING</span><b>◆</b><span>DATA SCIENCE</span><b>◆</b><span>SQL</span><b>◆</b><span>REACT</span><b>◆</b><span>AI ENGINEERING</span><b>◆</b>
+          <span>PYTHON</span><b>◆</b><span>MACHINE LEARNING</span><b>◆</b><span>DATA SCIENCE</span><b>◆</b><span>SQL</span><b>◆</b><span>REACT</span><b>◆</b><span>AI ENGINEERING</span><b>◆</b>
+        </div>
+      </section>
+
+      <section class="section work" id="work" aria-labelledby="work-title">
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow">01 / Selected work</span>
+            <h2 id="work-title">Built to <em>solve.</em></h2>
+          </div>
+          <p>A selection of systems exploring healthcare, retail, and hospitality.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured reveal" data-tilt>
+            <div class="project-top">
+              <span>01</span>
+              <a href="https://github.com/MohamedUkkas" target="_blank" rel="noreferrer" aria-label="View HospitalFlow AI">↗</a>
+            </div>
+            <div class="project-art hospital-art">
+              <div class="dashboard-shell">
+                <div class="dash-sidebar"><i></i><i></i><i></i><i></i></div>
+                <div class="dash-main">
+                  <div class="dash-header"></div>
+                  <div class="dash-stats"><i></i><i></i><i></i></div>
+                  <div class="dash-chart"><span></span><span></span><span></span><span></span><span></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>HospitalFlow AI</h3>
+                <p>AI-assisted hospital operations platform for patient flow and resource coordination.</p>
+              </div>
+              <div class="tags"><span>Python</span><span>Data</span><span>AI</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-top">
+              <span>02</span>
+              <a href="https://github.com/MohamedUkkas" target="_blank" rel="noreferrer" aria-label="View FreshMart">↗</a>
+            </div>
+            <div class="project-art retail-art">
+              <div class="product-orb"><span>FM</span></div>
+              <div class="product-ring"></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>FreshMart</h3>
+                <p>Role-based supermarket management experience.</p>
+              </div>
+              <div class="tags"><span>React</span><span>Firebase</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-top">
+              <span>03</span>
+              <a href="https://github.com/MohamedUkkas" target="_blank" rel="noreferrer" aria-label="View StayDesk AI">↗</a>
+            </div>
+            <div class="project-art desk-art">
+              <div class="chat-ui">
+                <div class="chat-line wide"></div>
+                <div class="chat-line short"></div>
+                <div class="chat-bubble">How can I help?</div>
+              </div>
+              <div class="desk-sphere"></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>StayDesk AI</h3>
+                <p>Conversational AI concept for hotel guest interactions.</p>
+              </div>
+              <div class="tags"><span>AI</span><span>Automation</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="about-index reveal">
+          <span class="eyebrow">02 / About</span>
+          <span class="index-line"></span>
+        </div>
+        <div class="about-copy reveal">
+          <h2 id="about-title">Turning complex data into <em>clear decisions.</em></h2>
+          <div class="about-details">
+            <p>I’m Mohamed-Ukkas, a final-year B.Tech student in Artificial Intelligence &amp; Data Science, graduating in 2027.</p>
+            <p>I build across the lifecycle—from exploring and preparing data to developing applications that solve real-world problems.</p>
+          </div>
+        </div>
+        <div class="metrics reveal">
+          <div><strong>2027</strong><span>Graduating</span></div>
+          <div><strong>5+</strong><span>Projects</span></div>
+          <div><strong>3</strong><span>Internships</span></div>
+        </div>
+      </section>
+
+      <section class="section experience" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow">03 / Experience</span>
+            <h2 id="experience-title">The <em>journey.</em></h2>
+          </div>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <time>2026</time>
+            <div><h3>Machine Learning Intern</h3><p>Nexila Technologies</p></div>
+            <span>Python · Pandas · Scikit-learn</span>
+          </article>
+          <article class="timeline-item reveal">
+            <time>2025</time>
+            <div><h3>Artificial Intelligence Intern</h3><p>VEI Technologies</p></div>
+            <span>AI concepts · Applications</span>
+          </article>
+          <article class="timeline-item reveal">
+            <time>2024</time>
+            <div><h3>Full-Stack Development Intern</h3><p>Webfarm Technologies</p></div>
+            <span>React · JavaScript · Vite</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta reveal" aria-label="Contact">
+        <span class="eyebrow">Have an idea?</span>
+        <h2>Let's build something <em>intelligent.</em></h2>
+        <a href="mailto:mohamedukkas.ai@gmail.com" class="cta-link">
+          mohamedukkas.ai@gmail.com <span>↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top"><span class="brand-mark">MU</span></a>
+      <p>Designed with curiosity. Built with code.</p>
+      <p>© 2026 Mohamed Ukkas</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
