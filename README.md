@@ -24,13 +24,15 @@
 
 </div>
 
-## Selected work
+## Selected repositories
 
-| Project | Focus | Technologies |
+| Repository | Focus | Technologies |
 | :--- | :--- | :--- |
-| **[HospitalFlow AI](https://github.com/MohamedUkkas)** | AI-assisted hospital operations and resource coordination | Python · Data · ML |
-| **[FreshMart](https://github.com/MohamedUkkas)** | Role-based supermarket management application | React · TypeScript · Firebase |
-| **[StayDesk AI](https://github.com/MohamedUkkas)** | Conversational AI concept for hotel guest interactions | AI · Automation |
+| **[PersonalMCP](https://github.com/MohamedUkkas/PersonalMCP)** | Personal MCP environment and tools | Python |
+| **[Webfarm Technology Full-Stack Intern](https://github.com/MohamedUkkas/Webfarm-Technology-FullStack-Intern)** | React and Vite sign-in page exercise | React · TypeScript · Vite |
+| **[Codespectra Intern Portfolio](https://github.com/MohamedUkkas/codespectra-intern-portfolio)** | Internship portfolio website | HTML · CSS |
+| **[Codespectra Intern Netflix Clone](https://github.com/MohamedUkkas/codespectra-intern-netflix-clone)** | Front-end clone and Java programming assignments | CSS · Java |
+| **[Full-Stack Course](https://github.com/MohamedUkkas/fullstack-course-ID-UKKASJ23FSJ049)** | Full-stack development course exercises | Java |
 
 ## Experience
 
@@ -43,7 +45,7 @@
 ```text
 Python          Pandas / NumPy / Scikit-learn
 SQL             MySQL / Data modeling
-Visualization   Excel / Power BI / Tableau
+Visualization   Excel / Power Light / Tableau
 Web             HTML / CSS / JavaScript / React
 Databases       Firebase / Firestore
 Cloud           AWS EC2 / AWS S3
