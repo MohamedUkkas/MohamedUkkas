@@ -45,7 +45,7 @@
 ```text
 Python          Pandas / NumPy / Scikit-learn
 SQL             MySQL / Data modeling
-Visualization   Excel / Power Light / Tableau
+Visualization   Excel / Power BI / Tableau
 Web             HTML / CSS / JavaScript / React
 Databases       Firebase / Firestore
 Cloud           AWS EC2 / AWS S3
