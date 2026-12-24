@@ -36,7 +36,7 @@
 
 ## Experience
 
-- **Machine Learning Intern** — Nexila Technologies · January 2026
+- **Data Science Intern** — Nexila Technologies · January 2026
 - **Artificial Intelligence Intern** — VEI Technologies · August 2025
 - **Full-Stack Development Intern** — Webfarm Technologies · February–April 2024
 
